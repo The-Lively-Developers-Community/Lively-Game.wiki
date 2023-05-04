@@ -4,7 +4,7 @@
 
 ||Urgent|Not Urgent|
 |-------------|-------------|-------------|
-|Important|P0 (enables hack exploit, big level skips or game impossible)|P2 (bug that won't help cheaters but big)|
+|Important|P0 (enables hack exploit, big level skips or game impossible)|P2 (a bug that won't help cheaters but big)|
 |Not important|P1 (can be exploited, but small level skip)|P3 (P2 bug, but is very small but annoying)|
 
 ## The known issues (sorted from highest to lowest priority)
@@ -15,7 +15,7 @@
 
 ## Fixed issues
 
-- P0 - You can fly by jumping, looking down, and pressing S (or jumping, looking up, and pressing W)
-- P0 - Capsule can tilt then fall down, thus making movement impossible
+- P0 - You can fly/highjump by jumping, looking down, and pressing S (or jumping, looking up, and pressing W)
+- P0 - Capsule can tilt then fall, thus making movement impossible
 - P0 - Capsule falling through the plane
-- P1 - Perfect timing can confuse the main camera to go out of the capsule, thus enabling the camera no clipping
+- P1 - Perfect timing can confuse the main camera to go out of the capsule, thus enabling the camera not clipping through walls.
