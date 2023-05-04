@@ -2,10 +2,10 @@
 
 ## Legend
 
-||Urgent|Not Urgent|
-|-------------|-------------|-------------|
-|Important|P0 (enables hack exploit, big level skips or game impossible)|P2 (a bug that won't help cheaters but big)|
-|Not important|P1 (can be exploited, but small level skip)|P3 (P2 bug, but is very small but annoying)|
+|Level|Urgent|Not Urgent|
+|:-:|:-:|:-:|
+|**Important**|P0 (enables hack exploit, big level skips, or game impossible)|P2 (a bug that won't help cheaters but is big)|
+|**Not important**|P1 (can be exploited, but small level skip)|P3 (P2 bug, but is very small but annoying)|
 
 ## The known issues (sorted from highest to lowest priority)
 
