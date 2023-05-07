@@ -9,10 +9,11 @@
 
 ## The known issues (sorted from highest to lowest priority)
 
-- P1 - you can literally do spiderman on the walls because of high friction
+- None, yet!
 
 ## Fixed issues
 
+- P1 - you can literally do spiderman on the walls because of high friction
 - P0 - You can fly/highjump by jumping, looking down, and pressing S (or jumping, looking up, and pressing W)
 - P0 - Capsule can tilt then fall, thus making movement impossible
 - P0 - Capsule falling through the plane
