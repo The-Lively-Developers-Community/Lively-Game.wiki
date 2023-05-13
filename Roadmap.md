@@ -1,6 +1,6 @@
 # The Roadmap
 
-## Pre-alpha/Basic game
+## Pre-alpha/Basic game (DONE)
 We plan on building the basic game first, with a simple parkour level (with bug fixes) with a speedrun stopwatch.
 
 ## Alpha
